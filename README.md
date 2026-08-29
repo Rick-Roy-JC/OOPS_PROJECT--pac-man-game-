@@ -1,28 +1,26 @@
-# PacMan Game (Java â€“ AWT)
+# Pac-Man í¿¡í±»
 
-This project is a simple Pac-Man style game made using Java.
-Only AWT components are used since that is what was covered in class.
+A classic Pac-Man game built as an Object-Oriented Programming project.
 
-The main aim of this project was to understand how basic game development
-works in Java, including handling keyboard input, drawing graphics on the
-screen, and running a simple game loop.
+**Team No. 28 â€” Mahindra University**
 
-The game includes:
-- A grid-based map
-- PacMan movement using arrow keys
-- Walls and food dots
-- Score tracking
-- Game ending once all food is eaten
+## Features
+- Player-controlled Pac-Man with keyboard input
+- Ghost enemies with movement AI
+- Pellet collection and score tracking
+- Collision detection and game-over logic
 
-The logic is written in a straightforward way rather than being optimized.
-Some parts of the code could probably be improved, but the focus was on
-making the game work correctly and be easy to understand.
+## OOP Concepts Used
+- **Inheritance** â€” shared base class for game entities (Pac-Man, ghosts)
+- **Polymorphism** â€” different movement behaviors per ghost
+- **Encapsulation** â€” game state managed inside classes
+- **Abstraction** â€” clean interfaces between game loop, rendering, and entities
 
-This project helped me get more comfortable with:
-- Java AWT
-- Event handling (keyboard input)
-- Graphics rendering
-- Using threads for a basic game loop
+## How to Run
+Add your build/run steps here.
 
-Overall, this was a good learning experience to apply Java concepts in a
-visual and interactive way.
+## Team
+- Aritra Roy
+- Poorna
+- Sameer
+- Aarohi
